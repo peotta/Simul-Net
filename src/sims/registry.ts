@@ -326,9 +326,10 @@ export const SIMS: SimMeta[] = [
     category: 'protocolos-seguros',
     title: 'Wi-Fi: segurança (WPA2 e WPA3)',
     summary: 'Autenticação e proteção em redes sem fio: o handshake de quatro vias, PSK e SAE (WPA3), o modo empresarial com 802.1X e EAP, a proteção de frames de gerência (PMF) e as defesas contra desautenticação e evil twin.',
-    topics: [],
-    rfcs: ['IEEE 802.11-2020 (inclui 802.11i e 802.11w)', 'IEEE 802.1X', 'RFC 3748'],
-    status: 'planned',
+    topics: ['PSK, PMK e o handshake de quatro vias', 'Senha errada, repetição e o Key Replay Counter', 'Chave de grupo (GTK) e o handshake de grupo', 'SAE: Commit, Confirm e o token anti-clogging', 'Rede mista PSK e SAE e o rebaixamento', 'Modo empresarial: EAP-TLS, PEAP e a PMK da MSK', 'AP falso e a validação do certificado', 'PMF, desautenticação forjada e SA Query', 'OWE (Enhanced Open)'],
+    rfcs: ['IEEE 802.11-2024 (cláusula 12)', 'IEEE 802.1X-2020', 'RFC 3748', 'RFC 5216', 'RFC 9190', 'RFC 7664', 'RFC 8110'],
+    status: 'available',
+    engine: 'nativo',
   },
   {
     id: 'ntp',

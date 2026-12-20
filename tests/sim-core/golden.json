@@ -621,5 +621,33 @@
     "f-senha": "4dead85b1f32c11b",
     "amostra:dis": "56c3d432835b8928",
     "textos": "121f3512103a5147"
+  },
+  "wifi-seguranca": {
+    "p-ok": "20e508ec006170a6",
+    "p-senha": "56a1391a85f500bb",
+    "p-perda3": "1548d6472261df11",
+    "p-grupo": "d7e1889d85275571",
+    "p-dic": "85cc1fa2ce9c202f",
+    "p-dic-def": "abd34e413cf628fe",
+    "s-ok": "74e6caf0583eee21",
+    "s-senha": "57de0562a66dce2c",
+    "s-clog": "0942994aec306b67",
+    "s-trans": "0a28d7fcea445351",
+    "s-trans-def": "1e1e8d323041ff05",
+    "e-tls": "3bef4ee43edd22d8",
+    "e-peap": "0fbfc806d42fb41b",
+    "e-evil": "0e57495376124cf0",
+    "e-evil-def": "5da5bf544f535bdf",
+    "e-cache": "9356bec112a2c033",
+    "f-deauth": "48455e5d04baa649",
+    "f-deauth-pmf": "a13439e5271c6742",
+    "f-mfpr": "367aa52320f23025",
+    "f-aberta": "d4ef3b4a08b0688a",
+    "f-owe": "27166428672b83d9",
+    "amostra:psk": "c142f1bd0119ad21",
+    "amostra:sae": "99ac6b9e08939a20",
+    "amostra:ent": "4216ad49c753ebb0",
+    "amostra:pmf": "bceedb8c6a88ab95",
+    "textos": "3b74058d53d3b2d0"
   }
 }
