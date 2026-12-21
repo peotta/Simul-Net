@@ -124,7 +124,6 @@ export const SIMS: SimMeta[] = [
     rfcs: ['RFC 8200', 'RFC 4291', 'RFC 4443', 'RFC 4861', 'RFC 4862', 'RFC 5952', 'RFC 4193'],
     status: 'available',
     engine: 'nativo',
-    novo: true,
   },
   {
     id: 'icmp',
@@ -330,6 +329,7 @@ export const SIMS: SimMeta[] = [
     rfcs: ['IEEE 802.11-2024 (cláusula 12)', 'IEEE 802.1X-2020', 'RFC 3748', 'RFC 5216', 'RFC 9190', 'RFC 7664', 'RFC 8110'],
     status: 'available',
     engine: 'nativo',
+    novo: true,
   },
   {
     id: 'ntp',

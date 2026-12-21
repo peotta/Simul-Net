@@ -42,7 +42,7 @@ sequenceDiagram
   Note over A: deriva a PTK e confere o MIC
   A->>C: 3/4 Install, GTK cifrada (KEK), MIC
   C->>A: 4/4 confirmação
-  Note over C,A: instalam a TK; a porta controlada abre
+  Note over C,A: instalam a TK e a porta controlada abre
 \`\`\`
 
 *Esquema 2 (o 4-way handshake, 12.7.6).* A PMK nunca trafega. Cada lado prova que a conhece com o MIC, e os nonces novos fazem a PTK mudar a cada conexão.

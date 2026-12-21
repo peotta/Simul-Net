@@ -28,8 +28,29 @@ function semNumeracao(texto: string): number[] {
   return falhas;
 }
 
+/**
+ * Linhas de um `sequenceDiagram` com ponto e vírgula. No Mermaid, o ";" separa comandos: numa nota ou mensagem, ele parte
+ * a linha ao meio e o diagrama não é desenhado.
+ */
+function comPontoEVirgula(texto: string): number[] {
+  const linhas = texto.split(/\r?\n/);
+  const falhas: number[] = [];
+  let dentro = false;
+  linhas.forEach((l, i) => {
+    const t = l.trim();
+    if (t === 'sequenceDiagram') dentro = true;
+    else if (/^(\\`|`){3}/.test(t)) dentro = false;
+    else if (dentro && t.includes(';')) falhas.push(i + 1);
+  });
+  return falhas;
+}
+
 describe('diagramas de sequência', () => {
-  it.each(arquivos().map((f) => [path.relative(root, f).split(path.sep).join('/'), f]))('%s: toda sequência usa autonumber', (_n, f) => {
+  const lista = arquivos().map((f) => [path.relative(root, f).split(path.sep).join('/'), f]);
+  it.each(lista)('%s: toda sequência usa autonumber', (_n, f) => {
     expect(semNumeracao(fs.readFileSync(f, 'utf8'))).toEqual([]);
+  });
+  it.each(lista)('%s: nenhuma sequência tem ponto e vírgula', (_n, f) => {
+    expect(comPontoEVirgula(fs.readFileSync(f, 'utf8'))).toEqual([]);
   });
 });
