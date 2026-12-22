@@ -21,6 +21,7 @@ export const NATIVE: Record<string, () => Promise<{ default: ProtocolDef }>> = {
   '802-1x': () => import('./802-1x/protocol'),
   'wifi': () => import('./wifi/protocol'),
   'wifi-seguranca': () => import('./wifi-seguranca/protocol'),
+  'vpn': () => import('./vpn/protocol'),
   'mpls': () => import('./mpls/protocol'),
   'ospf': () => import('./ospf/protocol'),
   'rip': () => import('./rip/protocol'),

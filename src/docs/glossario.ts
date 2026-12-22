@@ -80,7 +80,7 @@ export const GLOSSARIO: Sigla[] = [
   { sigla: 'TLS', expansao: 'Transport Layer Security', pt: 'segurança da camada de transporte', serve: 'estabelece um canal cifrado e autenticado entre dois pontos, a base do HTTPS' },
   { sigla: 'SSH', expansao: 'Secure Shell', serve: 'acesso remoto e transferência de arquivos por um canal cifrado, com autenticação do servidor e do usuário' },
   // ---- segurança ----
-  { sigla: 'CA', expansao: 'Certification Authority', pt: 'autoridade certificadora', serve: 'entidade que assina certificados digitais e é a âncora de confiança de quem os valida', escopo: ['802-1x', 'https', 'wifi-seguranca'] },
+  { sigla: 'CA', expansao: 'Certification Authority', pt: 'autoridade certificadora', serve: 'entidade que assina certificados digitais e é a âncora de confiança de quem os valida', escopo: ['802-1x', 'https', 'wifi-seguranca', 'vpn'] },
   { sigla: 'ID', expansao: 'Identifier', pt: 'identificador', serve: 'valor que distingue uma entidade ou uma consulta, como o router ID do BGP e o ID da consulta DNS' },
   // ---- lote A: siglas de dois documentos ----
   { sigla: 'LAN', expansao: 'Local Area Network', pt: 'rede local', serve: 'rede de alcance restrito, como a de um prédio ou laboratório, ligada por switches ou por Wi-Fi' },
@@ -191,6 +191,7 @@ export const GLOSSARIO: Sigla[] = [
   { sigla: 'MFPC', expansao: 'Management Frame Protection Capable', pt: 'PMF suportada', serve: 'bit do RSNE que indica suporte à proteção dos frames de gerência' },
   { sigla: 'MFPR', expansao: 'Management Frame Protection Required', pt: 'PMF exigida', serve: 'bit do RSNE que indica que a proteção dos frames de gerência é obrigatória' },
   { sigla: 'SA', expansao: 'Security Association', pt: 'associação de segurança', serve: 'o estado de segurança compartilhado entre o cliente e o AP; o SA Query verifica se ela ainda vale', escopo: ['wifi-seguranca'] },
+  { sigla: 'SA', expansao: 'Security Association', pt: 'associação de segurança', serve: 'reúne a chave, os algoritmos e os contadores de um sentido da comunicação protegida pelo IPsec (RFC 4301)', escopo: ['vpn'] },
   { sigla: 'AA', expansao: 'Authenticator Address', pt: 'endereço do autenticador', serve: 'o endereço MAC do AP, uma das entradas da derivação da PTK', escopo: ['wifi-seguranca'] },
   { sigla: 'SPA', expansao: 'Supplicant Address', pt: 'endereço do suplicante', serve: 'o endereço MAC do cliente, uma das entradas da derivação da PTK', escopo: ['wifi-seguranca'] },
   { sigla: 'CCMP-128', expansao: 'Counter Mode with CBC-MAC Protocol, 128 bits', serve: 'cifra do 802.11 baseada no AES que cifra e autentica os dados com uma chave de 128 bits', partes: ['AES'] },
@@ -313,7 +314,7 @@ export const GLOSSARIO: Sigla[] = [
   { sigla: 'PRF', expansao: 'Pseudo-Random Function', pt: 'função pseudoaleatória', serve: 'função do TLS 1.2 que gera as chaves a partir do segredo e dos números aleatórios; o TLS 1.3 usa o HKDF' },
   { sigla: 'DTLS', expansao: 'Datagram Transport Layer Security', serve: 'TLS adaptado ao UDP (RFC 9147)' },
   // ---- ICMP ----
-  { sigla: 'DF', expansao: 'Don\'t Fragment', pt: 'não fragmentar', serve: 'flag do cabeçalho IPv4 que proíbe a fragmentação do pacote; é a base do PMTUD', escopo: ['icmp', 'ipv4'] },
+  { sigla: 'DF', expansao: 'Don\'t Fragment', pt: 'não fragmentar', serve: 'flag do cabeçalho IPv4 que proíbe a fragmentação do pacote; é a base do PMTUD', escopo: ['icmp', 'ipv4', 'vpn'] },
   { sigla: 'MF', expansao: 'More Fragments', pt: 'mais fragmentos', serve: 'flag do cabeçalho IPv4 que indica que ainda há fragmentos depois deste', escopo: ['icmp', 'ipv4'] },
   { sigla: 'IHL', expansao: 'Internet Header Length', pt: 'comprimento do cabeçalho IP', serve: 'campo do cabeçalho IPv4 com o tamanho do cabeçalho em palavras de 32 bits (mínimo 5, ou 20 bytes)' },
   { sigla: 'CIDR', expansao: 'Classless Inter-Domain Routing', pt: 'roteamento entre domínios sem classes', serve: 'endereçamento por prefixo de qualquer comprimento (/n), que substituiu as classes A, B e C e permite agregar rotas (RFC 4632)', escopo: ['ipv4'] },
@@ -354,6 +355,10 @@ export const GLOSSARIO: Sigla[] = [
   { sigla: 'ESP', expansao: 'Encapsulating Security Payload', serve: 'protocolo IPsec que cifra e autentica os pacotes (RFC 4303)' },
   { sigla: 'AH', expansao: 'Authentication Header', pt: 'cabeçalho de autenticação', serve: 'protocolo IPsec que autentica o pacote sem cifrar; por incluir o endereço IP, não atravessa o NAT' },
   { sigla: 'IKE', expansao: 'Internet Key Exchange', serve: 'negocia as chaves e os parâmetros de uma associação IPsec' },
+  { sigla: 'ICV', expansao: 'Integrity Check Value', pt: 'valor de verificação de integridade', serve: 'código no fim do pacote ESP que revela qualquer alteração (RFC 4303)', escopo: ['vpn'] },
+  { sigla: 'ESN', expansao: 'Extended Sequence Number', pt: 'número de sequência estendido', serve: 'contador de 64 bits do ESP, do qual só 32 bits viajam no pacote (RFC 4303)', escopo: ['vpn'] },
+  { sigla: 'MODP', expansao: 'Modular Exponentiation', pt: 'exponenciação modular', serve: 'família de grupos Diffie-Hellman clássicos, como o grupo 14, de 2048 bits', escopo: ['vpn'] },
+  { sigla: 'MOBIKE', expansao: 'IKEv2 Mobility and Multihoming Protocol', serve: 'extensão do IKEv2 que mantém o túnel quando o endereço externo muda (RFC 4555)', escopo: ['vpn'] },
   { sigla: 'SPI', expansao: 'Security Parameter Index', pt: 'índice de parâmetros de segurança', serve: 'identifica a associação IPsec no ESP e no AH' },
   { sigla: 'CLI', expansao: 'Command-Line Interface', pt: 'interface de linha de comando', serve: 'interface de texto para configurar equipamentos', escopo: ['nat'] },
   { sigla: 'SIP', expansao: 'Session Initiation Protocol', serve: 'sinaliza chamadas de voz e vídeo; leva endereços dentro da mensagem, o que exige um ALG no NAT', escopo: ['nat'] },

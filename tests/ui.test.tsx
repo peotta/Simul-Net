@@ -70,7 +70,7 @@ describe('página inicial e categorias', () => {
 
 describe('página de um simulador', () => {
   it('simulador em preparação não incorpora nada', () => {
-    renderAt('/sim/vpn');
+    renderAt('/sim/' + SIMS.find((s) => s.status === 'planned')!.id);
     expect(screen.getByText(/em preparação/)).toBeTruthy();
     expect(screen.queryByTitle(/Simulador:/)).toBeNull();
   });

@@ -34,6 +34,7 @@ import { ripProtocol } from '../../src/sims/rip/protocol';
 import { x8021Protocol } from '../../src/sims/802-1x/protocol';
 import { wifiProtocol } from '../../src/sims/wifi/protocol';
 import { wifiSegurancaProtocol } from '../../src/sims/wifi-seguranca/protocol';
+import { vpnProtocol } from '../../src/sims/vpn/protocol';
 import { switchingProtocol } from '../../src/sims/switching/protocol';
 import { icmpProtocol } from '../../src/sims/icmp/protocol';
 import { httpsProtocol } from '../../src/sims/https/protocol';
@@ -104,6 +105,7 @@ const SIMS: [string, ProtocolDef][] = [
   ['congestionamento', congestionamentoProtocol],
   ['modem', modemProtocol],
   ['wifi-seguranca', wifiSegurancaProtocol],
+  ['vpn', vpnProtocol],
 ];
 
 describe.each(SIMS)('impressões digitais: %s', (name, def) => {
