@@ -23,7 +23,7 @@ Destaques: diagrama de sequência, captura de pacotes e campos das mensagens em 
 | Camada de transporte e segurança | TCP (com SACK e download) e UDP (com DNS e vídeo), Ataques e defesas TCP/UDP, HTTP/1.1, HTTP/2 e HTTP/3 (conexões, fluxos, QUIC, 0-RTT, perda de pacote e fallback), Controle de congestionamento (Reno, NewReno, CUBIC e BBR: janela, fila, bufferbloat, perda aleatória e mudança de capacidade, com comparação dos três) |
 | Protocolos de rede seguros | SSH (negociação, chaves, autenticação, túneis), HTTPS e TLS (handshake, certificados, HSTS e comparação HTTP x HTTPS), DNS e DNSSEC (resolução, cache e TTL, cadeia de confiança, envenenamento de cache, amplificação, DoT e DoH), FTP, FTPS e SFTP (canais de controle e dados, NAT e firewall, TLS e SSH), Firewall (filtragem sem estado e com estado, DMZ e defesas), 802.1X e RADIUS (EAP-TLS, PEAP e EAP-MD5, estado da porta, falhas, reautenticação, logoff, segundo dispositivo e riscos com defesas), Wi-Fi: segurança (WPA2-Personal e o 4-way handshake, SAE do WPA3, modo empresarial com 802.1X e EAP, PMF com SA Query e OWE, com AP falso, rebaixamento e desautenticação forjada no nível defensivo) |
 
-Em preparação: VPN (IPsec e WireGuard), WAF, SMTP e segurança de e-mail, IS-IS, SNMP e NTP. A situação de cada um está no [índice de documentação](docs/simuladores/README.md).
+Em preparação: VPN (IPsec e WireGuard), WAF, SMTP e segurança de e-mail, IS-IS, SNMP, NTP, IEEE 802.15.4 com 6LoWPAN e RPL. A situação de cada um está no [índice de documentação](docs/simuladores/README.md).
 
 > Os simuladores têm finalidade didática. Valores de chaves, hashes e assinaturas são ilustrativos e não oferecem segurança real.
 >

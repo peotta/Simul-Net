@@ -16,6 +16,7 @@ Switching, VLANs, spanning tree e Wi-Fi: como os frames são encaminhados, como 
 
 | Simulador | Motor | Situação | RFCs e padrões |
 | --- | --- | --- | --- |
+| IEEE 802.15.4 e 6LoWPAN | - | planejado | IEEE 802.15.4-2024, [RFC 4944](https://www.rfc-editor.org/rfc/rfc4944), [RFC 6282](https://www.rfc-editor.org/rfc/rfc6282), [RFC 6775](https://www.rfc-editor.org/rfc/rfc6775), [RFC 8505](https://www.rfc-editor.org/rfc/rfc8505), [RFC 8930](https://www.rfc-editor.org/rfc/rfc8930) |
 | [Switching e aprendizado de MAC](switching.md) | nativo | disponível | IEEE 802.1Q-2022 (inclui 802.1D), IEEE 802.3, [RFC 1112](https://www.rfc-editor.org/rfc/rfc1112), [RFC 4541](https://www.rfc-editor.org/rfc/rfc4541), [RFC 9776](https://www.rfc-editor.org/rfc/rfc9776) |
 | [STP, RSTP e MSTP](stp.md) | nativo | disponível | IEEE 802.1Q-2022 (inclui 802.1D, 802.1w e 802.1s), [RFC 4188](https://www.rfc-editor.org/rfc/rfc4188), [RFC 4318](https://www.rfc-editor.org/rfc/rfc4318) |
 | [VLAN e trunking (802.1Q)](vlan.md) | nativo | disponível | IEEE 802.1Q-2022, [RFC 9542](https://www.rfc-editor.org/rfc/rfc9542) |
@@ -37,6 +38,7 @@ Roteamento, endereçamento automático, diagnóstico e redes de operadora, em di
 | [MPLS (LDP e L3VPN)](mpls.md) | nativo | disponível | [RFC 3031](https://www.rfc-editor.org/rfc/rfc3031), [RFC 5036](https://www.rfc-editor.org/rfc/rfc5036), [RFC 4364](https://www.rfc-editor.org/rfc/rfc4364), [RFC 4381](https://www.rfc-editor.org/rfc/rfc4381) |
 | IS-IS | - | planejado | [RFC 1195](https://www.rfc-editor.org/rfc/rfc1195), ISO/IEC 10589 |
 | SNMP | - | planejado | [RFC 3411](https://www.rfc-editor.org/rfc/rfc3411), [RFC 3416](https://www.rfc-editor.org/rfc/rfc3416), [RFC 3414](https://www.rfc-editor.org/rfc/rfc3414) |
+| RPL (roteamento para redes de baixa potência) | - | planejado | [RFC 6550](https://www.rfc-editor.org/rfc/rfc6550), [RFC 6206](https://www.rfc-editor.org/rfc/rfc6206), [RFC 6552](https://www.rfc-editor.org/rfc/rfc6552), [RFC 6719](https://www.rfc-editor.org/rfc/rfc6719) |
 | NTP (sincronização de tempo) | - | planejado | [RFC 5905](https://www.rfc-editor.org/rfc/rfc5905), [RFC 8915](https://www.rfc-editor.org/rfc/rfc8915), [RFC 5906](https://www.rfc-editor.org/rfc/rfc5906) |
 | [ARP](arp.md) | nativo | disponível | [RFC 826](https://www.rfc-editor.org/rfc/rfc826), [RFC 1027](https://www.rfc-editor.org/rfc/rfc1027), [RFC 1122](https://www.rfc-editor.org/rfc/rfc1122), [RFC 5227](https://www.rfc-editor.org/rfc/rfc5227) |
 | [NAT (SNAT, DNAT e NAPT)](nat.md) | nativo | disponível | [RFC 2663](https://www.rfc-editor.org/rfc/rfc2663), [RFC 3022](https://www.rfc-editor.org/rfc/rfc3022), [RFC 4787](https://www.rfc-editor.org/rfc/rfc4787), [RFC 5382](https://www.rfc-editor.org/rfc/rfc5382), [RFC 5508](https://www.rfc-editor.org/rfc/rfc5508), [RFC 6598](https://www.rfc-editor.org/rfc/rfc6598), [RFC 6888](https://www.rfc-editor.org/rfc/rfc6888), [RFC 7857](https://www.rfc-editor.org/rfc/rfc7857) |

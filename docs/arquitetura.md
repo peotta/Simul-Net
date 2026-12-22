@@ -59,7 +59,7 @@ O núcleo está em `src/sim-core/` (`trace.ts`, `hash.ts`, `types.ts`) e a banca
 | 1 | Hub com registro, categorias e cartões | concluída |
 | 2 | Núcleo (`src/sim-core`) e bancada React | concluída |
 | 3 | Simuladores de enlace, rede, transporte e protocolos seguros sobre o núcleo (DNS e DNSSEC, ARP, HTTP, 802.1X, Wi-Fi, MPLS, OSPF, RIP, BGP, IPv4, IPv6, TCP, UDP, ataques e defesas TCP/UDP e os demais já listados no registro) | concluída |
-| 4 | Novos simuladores (VPN, SMTP, IS-IS, SNMP; o controle de congestionamento já está disponível) | prevista; usam o núcleo e a bancada desde o início |
+| 4 | Novos simuladores (VPN, WAF, SMTP, IS-IS, SNMP, NTP, IEEE 802.15.4 com 6LoWPAN, conforme a [proposta](propostas/802-15-4.md), e RPL; o controle de congestionamento já está disponível) | prevista; usam o núcleo e a bancada desde o início |
 
 ## 7. Testes
 
